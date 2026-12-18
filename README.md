@@ -4,7 +4,7 @@ YouTube 頻道「[好快齋｜AI × 常用工具](https://www.youtube.com/@haoku
 
 | 影片 | 繁體 | 简体 |
 |---|---|---|
-| Excel 多個檔案合併成一張總表：欄位名稱不同、日期格式亂也能對齊 | [下載](https://github.com/haokuaizhai/practice-files/releases/download/w1a-v1.0/haokuaizhai-w1a-excel-merge-zh-Hant-v1.0.zip) | [下载](https://github.com/haokuaizhai/practice-files/releases/download/w1a-v1.0/haokuaizhai-w1a-excel-merge-zh-Hans-v1.0.zip) |
+| Excel 多個檔案合併成一張總表：欄位名稱不同、日期格式亂也能對齊 | [下載](https://github.com/haokuaizhai/practice-files/releases/download/w1a-v1.1/haokuaizhai-w1a-excel-merge-zh-Hant-v1.1.zip) | [下载](https://github.com/haokuaizhai/practice-files/releases/download/w1a-v1.1/haokuaizhai-w1a-excel-merge-zh-Hans-v1.1.zip) |
 
 ## 怎麼用
 
